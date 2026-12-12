@@ -114,6 +114,10 @@
 		{
 			"Name": "PlasticSourceControl",
 			"Enabled": false
+		},
+		{
+			"Name": "LoreSourceControl",
+			"Enabled": false
 		}
 	],
 	"EpicSampleNameHash": "1673045636"
